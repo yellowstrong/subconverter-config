@@ -1,22 +1,9 @@
-# hz
-DOMAIN-SUFFIX,hetzner.cloud
-DOMAIN-SUFFIX,hetzner.com
-
 # myDomain
-DOMAIN-SUFFIX,xhtx.space
 DOMAIN-SUFFIX,miracle-hk.shop
 
 # sub
 DOMAIN-SUFFIX,sntp.me
-IP-CIDR,172.237.7.55/32,no-resolve
 DOMAIN-SUFFIX,wd-blue.com
 
 # server
 IP-CIDR,189.24.84.245/32,no-resolve
-IP-CIDR,121.54.188.89/32,no-resolve
-IP-CIDR,23.148.28.148/32,no-resolve
-IP-CIDR,111.119.204.66/32,no-resolve
-
-# other
-DOMAIN-SUFFIX,appstorrent.ru
-DOMAIN-SUFFIX,ntp.org
