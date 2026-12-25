@@ -10,7 +10,6 @@ DOMAIN-SUFFIX,miracle-hk.shop
 DOMAIN-SUFFIX,sntp.me
 IP-CIDR,172.237.7.55/32,no-resolve
 DOMAIN-SUFFIX,wd-blue.com
-DOMAIN-SUFFIX,qianlink.link
 
 # server
 IP-CIDR,189.24.84.245/32,no-resolve
