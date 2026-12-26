@@ -3,7 +3,12 @@ DOMAIN-SUFFIX,miracle-hk.shop
 
 # sub
 DOMAIN-SUFFIX,sntp.me
+DOMAIN-SUFFIX,qianlink.link
+DOMAIN-SUFFIX,liangxin.xyz
+DOMAIN-SUFFIX,wd-gold.com
 DOMAIN-SUFFIX,wd-blue.com
+DOMAIN-SUFFIX,linkcube.org
+DOMAIN-SUFFIX,api-linkcube.org
 
 # server
 IP-CIDR,189.24.84.245/32,no-resolve
